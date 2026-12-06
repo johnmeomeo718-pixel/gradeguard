@@ -24,3 +24,6 @@ src/
 npm install
 npm run dev
 ```
+
+
+Made by: John Rusty C. Meomeo, WebProgramming
